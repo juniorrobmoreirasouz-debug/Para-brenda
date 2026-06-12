@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title> Para Minha Brenda ❤️</title>
+
+<style>
+.fade{
+    opacity:0;
+    transform:translateY(100px);
+    transition:all 1.5s ease;
+}
+
+.fade.show{
+    opacity:1;
+    transform:translateY(0);
+}
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family: Arial, sans-serif;
+    background:url("img/foto-casal.jpg");
+    background-size:cover;
+    background-position:center;
+    background-attachment:fixed;
+    color:white;
+}
+
+.overlay{
+    background:rgba(0,0,0,0.7);
+    min-height:100vh;
+}
+
+section{
+    max-width:900px;
+    margin:auto;
+    padding:100px 30px;
+}
+
+h1{
+    text-align:center;
+    font-size:3rem;
+    margin-bottom:30px;
+}
+
+h2{
+    margin-top:50px;
+    margin-bottom:15px;
+}
+
+p{
+    font-size:1.2rem;
+    line-height:1.8;
+}
+
+.botao{
+    display:block;
+    width:280px;
+    margin:40px auto;
+    padding:18px;
+
+    border:none;
+    border-radius:50px;
+
+    background:#ff4f81;
+    color:white;
+
+    font-size:18px;
+    font-weight:bold;
+
+    cursor:pointer;
+
+    transition:0.4s;
+}
+
+.botao:hover{
+    transform:scale(1.05);
+    box-shadow:0 0 20px rgba(255,79,129,.6);
+}
+.botao{
+    animation:pulsar 2s infinite;
+}
+
+@keyframes pulsar{
+
+    0%{
+        transform:scale(1);
+    }
+
+    50%{
+        transform:scale(1.05);
+    }
+
+    100%{
+        transform:scale(1);
+    }
+
+}
+.final{
+    text-align:center;
+    font-size:1.5rem;
+}
+
+.galeria{
+    display:grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap:20px;
+    margin-top:30px;
+}
+
+.galeria img{
+    width:100%;
+    height:300px;
+    object-fit:cover;
+    border-radius:15px;
+    transition:0.4s;
+
+    box-shadow:0 0 15px rgba(255,255,255,.15);
+}
+
+.galeria img:hover{
+    transform:scale(1.05);
+}
+
+.capitulo{
+    min-height:100vh;
+
+    display:flex;
+    flex-direction:column;
+
+    justify-content:center;
+    align-items:center;
+
+    text-align:center;
+
+    padding:50px;
+}
+
+.capitulo h1{
+    margin-bottom:20px;
+}
+
+.capitulo p{
+    max-width:800px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="overlay">
+
+<section>
+
+<h1>❤️ Para Minha Brenda ❤️</h1>
+
+<p>
+Para BE, você ilumina meus dias e faz meu coração bater mais forte. Hoje, eu queria te dar algo especial, algo que represente o quanto você é importante para mim. Cada presente que você vai abrir tem um significado, uma história por trás, e eu espero que cada um deles te faça sorrir e sinta todo o amor que eu tenho por você.
+</p>
+
+<br>
+
+<p>
+Antes de abrir todos os presentes, eu queria te contar uma história.
+</p>
+
+<br>
+
+<p>
+Uma história sobre nós.
+</p>
+
+<button class="botao" onclick="document.getElementById('musica').play()">
+🎵 Nossa Musiquinha
+</button> 
+
+<h2 class="fade">🌹 Flor</h2>
+
+<p class="fade">
+Na história da Bela e a Fera, a rosa representava o tempo e a oportunidade de aprender a amar de verdade. Cada pétala lembrava que o tempo é precioso e que o amor precisa ser cuidado todos os dias.
+Esta rosa, lembra a gente. Não porque nosso amor tenha um prazo, mas porque ela me lembra que cada momento ao seu lado é valioso. Assim como a Bela enxergou além das aparências e conheceu o coração da Fera, você me conhece de um jeito que ninguém mais conhece.
+Você faz meus dias mais felizes, me ajuda a ser uma pessoa melhor e me mostra que o amor verdadeiro está nos pequenos gestos, na companhia, na confiança e no carinho que construímos juntos.
+Esta rosa é um símbolo do quanto eu valorizo o nosso tempo juntos e de como quero continuar cuidando do nosso amor, pétala por pétala, dia após dia.
+<h3>
+Diferente da rosa da história, esta não marca o tempo que temos. Ela lembra que cada segundo ao seu lado vale a pena e que eu escolheria você em todas as minhas histórias
+</h3>
+</p>
+
+<h2 class="fade">🐉 chaveiro </h2>
+
+<p>
+Os chaveiros me lembraram de nós, não pq somos dragões ksks. Mas assim como o Fúria da Noite e a Fúria da Luz, somos duas pessoas diferentes, com nossas próprias histórias, qualidades e defeitos, mas que encontraram uma à outra.
+Eles mostram que não é preciso ser igual para dar certo. O que importa é o carinho, a confiança e a vontade de caminhar juntos. Como no filme, penso em como você tornou minha vida mais feliz e em como gosto de compartilhar meus dias com você.
+</p>
+
+<h2>📸 Nossas Aventuras </h2>
+
+<div class="galeria">
+
+    <img src="img/foto1.jpeg" alt="Foto 1">
+    <img src="img/foto2.jpeg" alt="Foto 2">
+    <img src="img/foto3.jpeg" alt="Foto 3">
+    <img src="img/foto4.jpeg" alt="Foto 4">
+    <img src="img/foto5.jpg" alt="Foto 5">
+    <img src="img/foto6.jpg" alt="Foto 6">
+    <img src="img/foto7.jpg" alt="Foto 7">
+    <img src="img/foto8.jpg" alt="Foto 8">
+    <img src="img/foto9.jpg" alt="Foto 9">
+    
+
+
+</div>
+
+<h2> Brenda 🧑‍🤝‍🧑 </h2>
+
+<p>
+Existem pessoas que passam pela nossa vida e deixam lembranças. Mas existem pessoas que mudam a nossa vida completamente, e você é uma delas.
+Desde que você entrou na minha vida, os meus dias ficaram mais leves, os meus sorrisos mais sinceros e os meus sonhos mais bonitos. Você transformou momentos simples em lembranças inesquecíveis e me mostrou que o amor está nos pequenos detalhes, nas conversas, nos abraços, nas risadas e em cada instante que compartilhamos juntos.
+Nem sempre encontro as palavras certas para explicar o que sinto, porque o que você significa para mim é muito maior do que qualquer texto poderia descrever. Mas quero que você saiba que sou grato por cada momento ao seu lado, por cada apoio, por cada sorriso e por todo o carinho que você me dá.
+Você é uma das melhores coisas que já aconteceram na minha vida. E, independentemente do que o futuro nos reserve, quero continuar construindo memórias, vivendo aventuras e escrevendo novos capítulos ao seu lado.
+Obrigado por ser exatamente quem você é.
+</p>
+
+<div class="final">
+
+<br><br><br>
+
+❤️
+
+<br><br>
+
+<p>
+Se eu pudesse escolher qualquer aventura,
+eu escolheria viver todas elas ao seu lado.
+</p>
+
+<br>
+
+<p>
+Eu te amo.
+</p>
+
+</div>
+
+</section>
+
+</div>
+
+<audio id="musica" loop>
+    <source src="audio/musica.mp3" type="audio/mpeg">
+</audio>
+<script>
+
+const elementos = document.querySelectorAll('.fade');
+
+function revelar(){
+
+    elementos.forEach(el => {
+
+        const topo = el.getBoundingClientRect().top;
+
+        if(topo < window.innerHeight - 100){
+            el.classList.add('show');
+        }
+
+    });
+
+}
+
+window.addEventListener('scroll', revelar);
+
+revelar();
+
+</script>
+</body>
+</html>
